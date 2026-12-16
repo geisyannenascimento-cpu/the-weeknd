@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE WEEKND • Universo Musical</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Barra de Navegação -->
+    <header class="topo">
+        <div class="logo">THE WEEKND</div>
+        <nav>
+            <a href="#sobre">Quem é</a>
+            <a href="#albuns">Álbuns</a>
+            <a href="#curiosidades">Curiosidades</a>
+            <a href="#creditos">Equipe</a>
+        </nav>
+    </header>
+
+    <!-- Banner Principal com tag <img> -->
+    <section class="banner">
+        <img src="https://i.pinimg.com/736x/37/f5/7f/37f57f79de1356be72f44f36fb77a2b6.jpg" alt="The Weeknd no palco" class="banner-fundo">
+        
+        <div class="banner-conteudo">
+            <h1>A Revolução do<br>R&B e Synth-Pop</h1>
+            <p>
+                De faixas anônimas no YouTube aos maiores estádios do mundo: conheça a trajetória, 
+                a estética cinematográfica e os maiores sucessos de Abel Tesfaye.
+            </p>
+            <a href="#albuns" class="btn-principal">Explorar Discografia</a>
+        </div>
+    </section>
+
+    <!-- Seção Principal (Quem é The Weeknd + 3 Álbuns) -->
+    <main class="container secao-principal">
+        <div class="painel-grid">
+            
+            <!-- Cartão: Quem é The Weeknd -->
+            <section id="sobre" class="cartao-bio">
+                <h2>Quem é The Weeknd?</h2>
+                <p>
+                    <strong>Abel Makkonen Tesfaye</strong>, mundialmente conhecido como <strong>The Weeknd</strong>, 
+                    é um cantor, compositor e produtor musical nascido em Toronto, no Canadá, em 1990. 
+                    Ele ganhou fama mundial após publicar músicas anonimamente no YouTube em 2010, 
+                    chamando atenção pelo som sombrio que mistura R&B, pop e batidas eletrônicas.
+                </p>
+                <p>
+                    Vencedor de vários prêmios Grammy e dono de recordes históricos no Spotify com o hit 
+                    <em>"Blinding Lights"</em>, o artista ficou famoso por transformar cada álbum em uma 
+                    era visual cinematográfica e inesquecível.
+                </p>
+            </section>
+
+            <!-- Grade dos 3 Álbuns -->
+            <section id="albuns" class="cards-grid">
+                <article class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36">
+                    <h3>After Hours (2020)</h3>
+                </article>
+
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/pt/7/7b/DawnFM.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original">
+                    <h3>Dawn FM (2022)</h3>
+                </article>
+
+                <article class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452" alt="Capa do álbum Starboy">
+                    <h3>Starboy (2016)</h3>
+                </article>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Seção Interativa com JavaScript -->
+    <section id="curiosidades" class="container secao-curiosidades">
+        <div class="caixa-interativa">
+            <h2>Fatos & Curiosidades XO</h2>
+            <p id="texto-curiosidade">Clique no botão abaixo para descobrir curiosidades sobre o artista!</p>
+            <button onclick="proximaCuriosidade()" class="btn-principal">Descobrir Curiosidade</button>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="creditos">
+        <p>Desenvolvido por: <strong>[geisyanne carneiro do nascimento]</strong></p>
+        <p>Projeto Final • Autoria Web • Hospedado no GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
